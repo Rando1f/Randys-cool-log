@@ -1,4 +1,3 @@
-setTimeout(function(){
-    const loaderContainer = document.getElementById("loader-container");
-    loaderContainer.style.display = "none";
+window.setTimeout(function(){
+    $('#loader-container').hide();
 }, 11500);
