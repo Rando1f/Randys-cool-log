@@ -11,17 +11,6 @@
     z-index: 9999;
 }
 
-.loader {
-    width: 500px;
-    height: auto;
-    object-position: contain;
-    object-fit: contain;
-    border: none;
-    outline: none;
-    box-shadow: none;
-    background: transparent;
-}
-
 .heading {
     background-color: hsla(321, 100%, 50%, 0);
     position: fixed;
@@ -34,10 +23,9 @@
     z-index: 9998;
 }
 
-.randys01 {
+.rando1f-falling {
     float: right;
-    margin: 0 16px 12px 0;
-    height: 100px;
-    width: 100px;
-    z-index: 9998;
+    width: 25%;
+    right:0;
+    top: 0;
 }
